@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Note</title>
+</head>
+<body>
+
+<h1>Edit Note</h1>
+
+<form action="/update/{{ note['id'] }}" method="POST">
+
+    <textarea name="note" rows="5" cols="40">
+{{ note["content"] }}
+    </textarea>
+
+    <br><br>
+
+    <button type="submit">
+        Update Note
+    </button>
+
+</form>
+
+<br>
+
+<a href="/">Back</a>
+
+</body>
+</html>
